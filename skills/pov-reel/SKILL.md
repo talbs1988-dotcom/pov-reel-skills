@@ -116,7 +116,7 @@ npm run render          # מרנדר את הקומפוזיציה Main
 
 **מצב 2 — ריל** (יקר, כשרוצים סרטון)
 
-3. **הנפשה** — לקחת תמונה **מאושרת** מהבנק ולהנפיש. seedance_2_0, תנועה עדינה. [shots.md](references/shots.md)
+3. **הנפשה** — לקחת תמונה **מאושרת** מהבנק ולהנפיש. seedance_2_0, תנועה עדינה אבל **במהירות טבעית — לא סלואו מושן** (איטי מדי מסגיר AI מיד). [shots.md](references/shots.md)
 4. **סנכרון לביט** — רק בריל רב-סצנתי עם פסקול. אורך הסצנה נגזר מה-BPM, לא ממספר עגול של שניות. [beat-sync.md](references/beat-sync.md)
 5. **טקסט ורינדור** — Remotion, פונט Rubik, עברית RTL. ה-POV מגיע מבחוץ (מסוכן התמלול). [remotion-text.md](references/remotion-text.md)
 
